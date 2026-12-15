@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "6c3e72ad31281462c18fdb78f3fd089072e0545a6a42087e8230a5726b0ff6f9",
-      "source": {
-        "revision": "eb7c28fc09d47d56acdf31bf92dedd875c4eb6d9",
-        "path": "README.md",
-        "sha256": "a0244d49e289f8c3b7c131b134f123789a8f319ca3859d2884c922a7993aa88c",
-        "authors": [
-          "Peter Frankl",
-          "Jian Wang"
-        ],
-        "locator": "Section 1, equation (1.1), page 1",
-        "prior_credit": "Peter Frankl and Jian Wang establish this result or give its application in the fixed edition."
-      },
       "reading": {
         "en": {
           "statement": "The size of a family is at most the product of the sizes of its traces on any partition of the ground set.",
@@ -36,7 +23,44 @@
           "title": "分块迹的乘积上界",
           "value": "此命题独立列出有限并集族论证中使用的条件和结论，便于核验。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The blocks are indexed by a finite type, their union is the ground set and distinct blocks are disjoint. The trace is the image of the intersection map.",
+        "correspondence": {
+          "conclusion": "The size of a family is at most the product of the sizes of its traces on any partition of the ground set.",
+          "correspondence": "The blocks are indexed by a finite type, their union is the ground set and distinct blocks are disjoint. The trace is the image of the intersection map.",
+          "definitions": "The ground set is the labeled finite set of the indicated size. A family consists of distinct subsets. Degrees count family members containing the point. Choices of members allow repetition.",
+          "hypotheses": "The size of a family is at most the product of the sizes of its traces on any partition of the ground set.",
+          "reviewer": "site-review-j27SeOzro4YiXXWqC8OyDM45kFyNLQABPpU5KUVnobE",
+          "scope": "Section 1, equation (1.1), page 1",
+          "source_statement": "The blocks are indexed by a finite type, their union is the ground set and distinct blocks are disjoint. The trace is the image of the intersection map."
+        },
+        "dependencies": "Mathlib finite sets, products and sums, and real square roots and powers for the Fourier bound.",
+        "domains": "Finite subsets, finite families, natural cardinalities and real scalars where indicated.",
+        "evidence": {
+          "audit_sha256": "73fb1f32e35453a48bac8560a839c2d74a5a7ebf8395eba80e04ee9d134dc003",
+          "owner_pull_request": 1,
+          "proposal_sha256": "80d5330cdb9134e86c2fb67e3f390a55e244cc292fd79a374a035bc61b0bfe86"
+        },
+        "nonvacuity": "The finite domain includes empty families when coverage or nonemptiness is not required. A singleton family or a family of all singletons supplies a finite test in the relevant positive ground-set cases.",
+        "preparer": "site-publication-eb7c28fc09d47d56acdf31bf92dedd875c4eb6d9",
+        "reviewer": "site-review-j27SeOzro4YiXXWqC8OyDM45kFyNLQABPpU5KUVnobE",
+        "source_sha256": "a0244d49e289f8c3b7c131b134f123789a8f319ca3859d2884c922a7993aa88c",
+        "target_digest": "6c3e72ad31281462c18fdb78f3fd089072e0545a6a42087e8230a5726b0ff6f9"
+      },
+      "source": {
+        "authors": [
+          "Peter Frankl",
+          "Jian Wang"
+        ],
+        "locator": "Section 1, equation (1.1), page 1",
+        "path": "README.md",
+        "prior_credit": "Peter Frankl and Jian Wang establish this result or give its application in the fixed edition.",
+        "revision": "eb7c28fc09d47d56acdf31bf92dedd875c4eb6d9",
+        "sha256": "a0244d49e289f8c3b7c131b134f123789a8f319ca3859d2884c922a7993aa88c"
+      },
+      "state": "ready",
+      "target_digest": "6c3e72ad31281462c18fdb78f3fd089072e0545a6a42087e8230a5726b0ff6f9"
     }
   }
 }
