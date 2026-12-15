@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-013600-8DB6-ProjectionProductBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "6c3e72ad31281462c18fdb78f3fd089072e0545a6a42087e8230a5726b0ff6f9",
+      "source": {
+        "revision": "eb7c28fc09d47d56acdf31bf92dedd875c4eb6d9",
+        "path": "README.md",
+        "sha256": "a0244d49e289f8c3b7c131b134f123789a8f319ca3859d2884c922a7993aa88c",
+        "authors": [
+          "Peter Frankl",
+          "Jian Wang"
+        ],
+        "locator": "Section 1, equation (1.1), page 1",
+        "prior_credit": "Peter Frankl and Jian Wang establish this result or give its application in the fixed edition."
+      },
+      "reading": {
+        "en": {
+          "statement": "The size of a family is at most the product of the sizes of its traces on any partition of the ground set.",
+          "title": "A product bound from traces on a partition",
+          "value": "This result isolates a step in the finite union family argument so its hypotheses and conclusion can be checked independently."
+        },
+        "zh": {
+          "statement": "对于全集的任意划分，集合族的大小至多是它在各块上的迹的大小之积。",
+          "title": "分块迹的乘积上界",
+          "value": "此命题独立列出有限并集族论证中使用的条件和结论，便于核验。"
+        }
+      }
+    }
+  }
 }
