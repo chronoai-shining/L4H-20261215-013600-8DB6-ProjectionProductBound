@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "On an empty ground set an empty partition gives an empty product of one, and the family has at most one member.",
+      "clause": "source-result",
+      "conclusion": "The vector of traces determines a family member by taking its union, so the family injects into the product.",
+      "definitions": "Intersection with each part is applied member by member and image removes duplicate traces.",
+      "dependencies": "Finite set image and finite product encode exactly the trace construction and its size.",
+      "hypotheses": "The union of all parts is the whole ground set and distinct parts have disjoint intersection.",
+      "nonvacuity": "For a partition into two nonempty parts the full powerset attains equality by choosing the two traces independently.",
+      "quantifiers": "The universally quantified family and tuple of parts allow arbitrary finite ground-set and partition sizes.",
+      "scope_and_credit": "Equation one dot one on page one is the partition inequality recorded by Frankl and Wang.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "80d5330cdb9134e86c2fb67e3f390a55e244cc292fd79a374a035bc61b0bfe86",
+  "repository": "lean4human/L4H-20261215-013600-8DB6-ProjectionProductBound",
+  "reviewer_operation": "site-review-j27SeOzro4YiXXWqC8OyDM45kFyNLQABPpU5KUVnobE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked the complete claim at Section 1, equation (1.1), page 1 against the frozen source and its definitions. The map taking a set to its trace in each part is injective by coverage of the partition.",
+  "source_digest": "a0244d49e289f8c3b7c131b134f123789a8f319ca3859d2884c922a7993aa88c",
+  "target_id": "proposition"
+}
